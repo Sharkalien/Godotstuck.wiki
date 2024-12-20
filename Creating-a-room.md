@@ -1,5 +1,3 @@
-To-do
-
 ## Basic tree structure
 A room scene must consist of at least these four nodes:
 1. A **Node2D** or **YSort** as the root node
@@ -25,9 +23,11 @@ You will normally want to use a **YSort** node as the root of the scene to make 
 
 The **RemoteTransform2D** is used to synchronize the camera's position with the player. You will have to assign the remote path to the camera in the Inspector dock.
 
+***
+
 ## Adding background music/audio
 To make an audio track autoplay when you first enter a scene, attach the **Room.gd** script from the **Scripts** folder to the root node. Then drag and drop the audio file from the **Audio** folder (assuming you've already imported tracks into it) to the "Bgm Track" property in the Inspector Dock.
 
 The audio will only continue to play if the next room you transition to also has the same audio track. It will stop playing if there is no Room.gd script attached or audio track assigned.
 
-If an audio track has been stopped from a custom script, it will need to be manually played if the player transitions from a room to another that shares the same stopped audio track.
+If an audio track has been paused from a custom script, it will need to be manually resumed if the player transitions from a room to another that shares the same stopped audio track.
