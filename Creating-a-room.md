@@ -25,6 +25,11 @@ The **RemoteTransform2D** is used to synchronize the camera's position with the 
 
 ***
 
+## Setting boundaries
+To define the space where the player can walk on, it's easier to think of it as setting it where the player _cannot_ walk on.
+
+***
+
 ## Adding background music/audio
 To make an audio track autoplay when you first enter a scene, attach the **Room.gd** script from the **Scripts** folder to the root node. Then drag and drop the audio file from the **Audio** folder (assuming you've already imported tracks into it) to the "Bgm Track" property in the Inspector Dock.
 
