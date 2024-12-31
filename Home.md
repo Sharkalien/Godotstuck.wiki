@@ -11,7 +11,7 @@ To get started, first download the template project to your computer from the re
 
 ![Download ZIP](https://github.com/user-attachments/assets/c25b41b4-233c-467a-a72c-a6cd8a8796a5)
 
-Then download Godot 3.5 for your operating system [here](https://godotengine.org/download/archive/3.5-stable/). After you have downloaded the ZIP file, extract it and just run the executable inside. No installation required!
+Then download Godot 3.6 for your operating system [here](https://godotengine.org/download/archive/3.6-stable/). After you have downloaded the ZIP file, extract it and just run the executable inside. No installation required!
 
 With Godot open, click on the "Import" button in the right sidebar and navigate to the folder where you have the template project downloaded and extracted to.
 ![Import](https://github.com/user-attachments/assets/38376c80-7569-4247-bed7-18ac662becdd)
