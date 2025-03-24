@@ -26,7 +26,7 @@ The **RemoteTransform2D** is used to synchronize the camera's position with the 
 ***
 
 ## Setting boundaries
-To define the space where the player can walk on, it's easier to think of it as setting it where the player _cannot_ walk on.
+To define the space where the player can walk on in the room, add a **StaticBody2D** and a **CollisionPolygon2D** with its **Build Mode** set to **Segments** in the Inspector dock. This makes the shape act as a sort of fence, keeping the player either inside or outside of the shape's edges.
 
 ***
 
