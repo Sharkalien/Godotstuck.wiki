@@ -31,3 +31,9 @@ This will open up a preview window where you can tweak the level of simplificati
 Once its created, you can then manually edit any points to better fit the sprite.
 
 ![image](https://github.com/user-attachments/assets/2dd1e121-528d-40fd-9c4c-b0d395776c47)
+
+***
+
+## Adding commands
+
+todo
