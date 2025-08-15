@@ -31,7 +31,7 @@ To define the space where the player can walk on in the room, add a **StaticBody
 ***
 
 ## Adding background music/audio
-To make an audio track autoplay when you first enter a scene, attach the **Room.gd** script from the **Scripts** folder to the root node. Then drag and drop the audio file from the **Audio** folder (assuming you've already imported tracks into it) to the "Bgm Track" property in the Inspector Dock.
+To make an audio track autoplay when you first enter a scene, attach the **Room.gd** script from the **Scripts** folder to the root node. Then drag and drop the audio file from the **Audio** folder (assuming you've already imported tracks into it) to the "Background Audio" property in the Inspector Dock.
 
 The audio will only continue to play if the next room you transition to also has the same audio track. It will stop playing if there is no Room.gd script attached or audio track assigned.
 
